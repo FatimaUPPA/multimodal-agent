@@ -1,0 +1,16 @@
+# Environment
+.env
+venv/
+
+# Data (too large for GitHub)
+data/screenshots/
+data/pdfs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# MongoDB
+*.log
